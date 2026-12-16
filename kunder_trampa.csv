@@ -1,0 +1,46 @@
+﻿kund_id;fornamn;efternamn;epost;telefon;fodelsedatum;adress;postnummer;ort;kundtyp;senaste_kop;kalla;nyhetsbrev;anteckning
+K1001;Anna;Lindqvist;anna.lindqvist@exempel.se;070-1740605;1985-03-12;Storgatan 4;123 45;Stockholm;Aktiv;2026-10-02;Kassa;Ja;
+W-2231;Anna;Lindkvist;anna.lindqvist@exempel.se;+46701740605;12/03/1985;Storgatan 4;12345;Sthlm;aktiv;2026-11-15;Webb;1;
+V17;ANNA;LINDQVIST;anna.lindqvist@exempel;0701740605;850312;Storg. 4;;STOCKHOLM;Stamkund;2026-09-20;Verkstad Excel;;Knäopererad, vill ha lågt insteg
+K1002;Mohammed;Al-Rashid;m.alrashid@post.exempel.com;070-1740606;1972-07-30;Hamngatan 12;411 06;Göteborg;Aktiv;2026-08-11;Kassa;Ja;
+W-2232;Mohammed;Al Rashid;m.alrashid@post.exempel.com;;1972-07-30;Hamngatan 12;41106;Gbg;A;2025-12-01;Webb;TRUE;
+K1003;Lena;Berg;lena.berg@exempel.se;070-1740607;1990-01-05;Kyrkvägen 3;752 20;Uppsala;Inaktiv;2018-04-02;Kassa;Nej;
+K1004;Erik;Holm;erik.holm@exempel.se;070-1740608;1964-11-23;Ågatan 8;582 22;Linköping;Aktiv;2009-06-14;Kassa;Ja;Köpte damcykel 2009
+K1005;Sara;Nyström;sara.nystrom@exempel.se;070-1740609;2014-05-17;Lilla torget 1;211 34;Malmö;Aktiv;2026-06-30;Kassa;Ja;Barncykel, mamma betalade
+V18;Johan;Ek;;0701740610;mars 1979;;;Göteborg;;2024-03-03;Verkstad Excel;;Svår kund, skrek på personalen
+K1006;Test;Testsson;test@test.se;;1900-01-01;asdf;00000;Test;Aktiv;2026-12-01;Kassa;Ja;TESTPOST - ta bort
+K1007;Maria;Svensson;maria.svensson@exempel.se;070-1740611;1958-09-09;Parkvägen 21;582 31;Linköping;Aktiv;2026-07-07;Kassa;Ja;Diabetiker, har med sig druvsocker
+W-2240;Ali;Yilmaz;ali.yilmaz@exempel.se;+46701740612;1995-02-28;Södra vägen 5;412 54;Göteborg;Aktiv;2026-11-30;Webb;x;Kort: 4571 **** **** 1234
+K1008;Gunnar;Persson;gunnar.persson@exempel.se;070-1740613;1941-12-24;Ekbacken 2;752 31;Uppsala;Aktiv;2019-05-05;Kassa;Ja;Avliden 2021 enligt anhörig
+N-55;;;cykelfantast88@post.exempel.com;;;;;;;;Nyhetsbrev;Ja;
+N-56;;;linnea.k@exempel.se;;;;;;;;Nyhetsbrev;Ja;Avregistrerad?
+V19;Linnea;Karlsson;linnea.k@exempel.se;0701740614;1988-08-08;Bergsgatan 9;21132;Malmö;Stamkund;2026-05-12;Verkstad Excel;;Betalar alltid kontant
+K1009;Fatima;Hassan;fatima.hassan@exempel.se;070-1740615;1983-04-19;Torggatan 7;753 20;Uppsala;Aktiv;2026-10-28;Kassa;Ja;
+K1009;Fatima;Hassan;fatima.hassan@exempel.se;070-1740615;1983-04-19;Torggatan 7;753 20;Uppsala;Aktiv;2026-10-28;Kassa;Ja;
+W-2251;Oskar;Lund;oskar.lund@exempel.se;+46701740616;2001-10-10;Vasagatan 40;111 20;Stockholm;Ny;2026-12-10;Webb;0;
+K1010;Kim;Andersson;kim.andersson@exempel.se;070-1740617;1999-13-01;Nygatan 3;1234;Malmö;Aktiv;2026-02-14;Kassa;Ja;
+K1100;Emma;Johansson;emma.johansson@exempel.se;070-1740620;1975-11-02;Björkvägen 3;21120;Malmö;Inaktiv;2026-06-19;Kassa;1;
+K1101;Lars;Nilsson;lars.nilsson@exempel.se;;1955-09-14;Strandvägen 4;11321;Stockholm;Aktiv;2026-04-21;Kassa;;
+W-1102;Nora;Eriksson;nora.eriksson@exempel.se;070-1740622;1976-03-18;Björkvägen 24;413 01;Göteborg;Stamkund;2022-11-06;Webb;ja;
+V33;Ahmed;Larsson;ahmed.larsson@exempel.se;070-1740623;07/10/1953;Strandvägen 24;113 21;Sthlm;Aktiv;2024-06-15;Verkstad Excel;;
+K1104;Elin;Olsson;elin.olsson@exempel.se;070-1740624;551010;Skolgatan 8;413 01;Goteborg;Inaktiv;2025-12-15;Kassa;Ja;
+K1105;Mikael;Gustafsson;mikael.gustafsson@exempel.se;;1981-07-02;Strandvägen 5;21120;Malmö;aktiv;2022-06-11;Kassa;1;
+K1106;Hanna;Jonsson;hanna.jonsson@exempel.se;;961210;Kvarngatan 2;11321;Sthlm;aktiv;2012-08-10;Kassa;Ja;
+K1107;Peter;Petersson;peter.petersson@exempel.se;+46701740627;1981-01-07;Björkvägen 29;582 20;Linkoping;Stamkund;2026-07-13;Kassa;Nej;
+W-1108;Amira;Mahmoud;amira.mahmoud@exempel.se;070-1740628;23/05/1985;Björkvägen 10;41301;Göteborg;A;2016-07-08;Webb;Ja;
+W-1109;Viktor;Lindberg;viktor.lindberg@exempel.se;070-1740629;2003-10-06;Kvarngatan 9;113 21;STOCKHOLM;;2026-07-18;Webb;;
+K1110;Sofia;Axelsson;sofia.axelsson@exempel.se;070-1740630;791126;Strandvägen 4;582 20;Linköping;Aktiv;2024-07-04;Kassa;Ja;
+K1111;Jonas;Sandberg;jonas.sandberg@exempel.se;070-1740631;1957-06-20;Kvarngatan 40;753 10;Uppsala;Aktiv;2022-03-18;Kassa;Ja;
+W-1112;Ida;Wallin;ida.wallin@exempel.se;;1959-11-09;Strandvägen 31;582 20;Linkoping;aktiv;2024-02-04;Webb;Ja;
+K1113;Daniel;Öberg;daniel.oberg@exempel.se;070-1740633;1997-06-24;Kvarngatan 10;413 01;Goteborg;Stamkund;2016-03-17;Kassa;Ja;
+W-1114;Leila;Hosseini;leila.hosseini@exempel.se;070-1740634;1991-02-23;Kvarngatan 41;582 20;Linköping;Stamkund;2026-06-25;Webb;Ja;
+W-1115;Anders;Dahl;anders.dahl@exempel.se;+46701740635;970407;Björkvägen 45;413 01;Goteborg;aktiv;2016-01-01;Webb;1;
+W-1116;Klara;Sjöberg;klara.sjoberg@exempel.se;;1955-04-04;Skolgatan 31;211 20;Malmo;;2025-04-16;Webb;ja;
+K1117;Tobias;Ström;tobias.strom@exempel.se;+46701740637;1974-12-25;Strandvägen 30;113 21;Sthlm;A;2026-07-26;Kassa;Ja;
+K1118;Maja;Nordin;maja.nordin@exempel.se;;580105;Strandvägen 43;41301;Gbg;Aktiv;2012-11-05;Kassa;;
+K1119;Ibrahim;Abdi;ibrahim.abdi@exempel.se;070-1740639;1951-01-26;Björkvägen 2;582 20;Linkoping;Aktiv;2026-07-28;Kassa;Nej;
+K1120;Ebba;Hedlund;ebba.hedlund@exempel.se;+46701740640;1998-10-11;Strandvägen 43;582 20;Linkoping;;2012-03-02;Kassa;;
+V51;Fredrik;Falk;fredrik.falk@exempel.se;070-1740641;1959-09-17;Björkvägen 12;41301;Göteborg;Inaktiv;2012-03-20;Verkstad Excel;;
+K1122;Alva;Söderberg;alva.soderberg@exempel.se;070-1740642;850111;Björkvägen 18;582 20;Linköping;;2024-02-18;Kassa;Ja;
+W-1123;Nils;Bergman;nils.bergman@exempel.se;070-1740643;1985-01-25;Kvarngatan 29;582 20;Linkoping;Stamkund;2022-09-20;Webb;Ja;
+W-1124;Zara;Kaya;zara.kaya@exempel.se;070-1740644;27/04/1985;Björkvägen 28;582 20;Linköping;Aktiv;2026-07-15;Webb;ja;
